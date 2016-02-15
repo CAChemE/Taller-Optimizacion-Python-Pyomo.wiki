@@ -30,6 +30,12 @@
 * Comparativas entre solvers http://plato.asu.edu/sub/benchm.html
 * Manuel usa y recomienda Gurobi http://www.gurobi.com/resources/switching-to-gurobi/open-source-solvers, mientras que en la UA prefieren CPLEX
 
+## En español
+
+¡Un único artículo con código!
+
+* Pyomo + R http://jornadas-r.conento.com/Estudio-Optimizacion-Entera-Mixta-No-Lineal-(MINLP)-con-R-y-Pyomo.pdf
+
 ## Instalación
 
 * `pip install pyomo` funciona en un entorno conda, pero se podrían preparar recetas.
