@@ -3,6 +3,10 @@
 * Información y temario http://cacheme.org/optimizacion-programacion-matematica-con-python-pyomo/
 * Agenda completa del mes cultural http://origin.eps.ua.es/servicios/noticiaeps/03521/es/eps/calendario-actividades-completo-mes-cultural-eps-2016
 
+## Optimización
+
+* http://www.optimization-online.org/
+
 ## Pyomo
 
 * Web de Pyomo (la buena) http://www.pyomo.org/
