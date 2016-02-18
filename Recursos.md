@@ -6,6 +6,7 @@
 ## Optimización
 
 * http://www.optimization-online.org/
+* Comparación de solvers http://www.gams.com/help/index.jsp?topic=%2Fgams.doc%2Fsolvers%2Findex.html
 
 ## Pyomo
 
