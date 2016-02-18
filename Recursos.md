@@ -7,6 +7,7 @@
 
 * http://www.optimization-online.org/
 * Comparación de solvers http://www.gams.com/help/index.jsp?topic=%2Fgams.doc%2Fsolvers%2Findex.html
+* Descargar solvers desde la web de AMPL http://ampl.com/products/solvers/open-source/
 
 ## Pyomo
 
@@ -17,6 +18,10 @@
 * Incidencias abiertas https://software.sandia.gov/trac/pyomo/query
 * Código fuente https://software.sandia.gov/trac/pyomo/browser
 * Soporte https://groups.google.com/forum/#!forum/pyomo-forum
+
+## Solvers
+
+* BONMIN para MINLP a través de NEOS http://www.neos-server.org/neos/solvers/minco:Bonmin/AMPL.html
 
 ## Problemas
 
